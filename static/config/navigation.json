@@ -3,47 +3,47 @@
     {
       "type": "menu",
       "settings": {
-        "name": "QGIS [Country]",
+        "name": "QGIS Brasil",
         "children": [
           {
             "type": "second-menu",
             "settings": {
-              "name": "Home",
+              "name": "Início",
               "href": "/"
             }
           },
           {
             "type": "second-menu",
             "settings": {
-              "name": "About Us",
+              "name": "Sobre Nós",
               "href": "/about-us/"
             }
           },
           {
             "type": "second-menu",
             "settings": {
-              "name": "Case Studies",
+              "name": "Casos de Estudo",
               "href": "/case-studies/"
             }
           },
           {
             "type": "second-menu",
             "settings": {
-              "name": "Events",
+              "name": "Eventos",
               "href": "/events/"
             }
           },
           {
             "type": "second-menu",
             "settings": {
-              "name": "Community",
+              "name": "Comunidade",
               "href": "/community/"
             }
           },
           {
             "type": "second-menu",
             "settings": {
-              "name": "Tutorials",
+              "name": "Tutoriais",
               "href": "/tutorials/"
             }
           },
@@ -57,7 +57,7 @@
           {
             "type": "second-menu",
             "settings": {
-              "name": "Rules",
+              "name": "Regras",
               "href": "/rules/"
             }
           }

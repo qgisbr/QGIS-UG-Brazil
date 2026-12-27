@@ -1,27 +1,27 @@
 ---
 type: "page"
-title: "Community"
-subtitle: "QGIS ecosystem"
+title: "Comunidade"
+subtitle: "Ecossistema QGIS"
 draft: false
 sidebar: true
 ---
 
 {{< content-start >}}
 
-# QGIS User Group Ecosystem
+# Ecossistema do Grupo de Usuários QGIS
 
-Discover companies, contributors, and products supporting QGIS.
+Descubra empresas, colaboradores e produtos que apoiam o QGIS.
 
 {{< columns-start >}}
 {{< column-start class="is-flex-direction-column is-half">}}
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1" >}}
 
-### Companies & Partners
+### Empresas e Parceiros
 
-- **[Company name]** — Services offered, location, contact
-- **[Company name]** — Services offered, location, contact
-- **[Company name]** — Services offered, location, contact
+- **[Nome da empresa]** — Serviços oferecidos, localização, contato
+- **[Nome da empresa]** — Serviços oferecidos, localização, contato
+- **[Nome da empresa]** — Serviços oferecidos, localização, contato
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}
@@ -31,11 +31,11 @@ Discover companies, contributors, and products supporting QGIS.
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1" >}}
 
-### Plugins & Products
+### Complementos e Produtos
 
-- **[Plugin/product]** — Short description, link
-- **[Plugin/product]** — Short description, link
-- **[Plugin/product]** — Short description, link
+- **[Complemento/produto]** — Breve descrição, link
+- **[Complemento/produto]** — Breve descrição, link
+- **[Complemento/produto]** — Breve descrição, link
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}
@@ -47,11 +47,11 @@ Discover companies, contributors, and products supporting QGIS.
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1" >}}
 
-### Contributors & Volunteers
+### Colaboradores e Voluntários
 
-- **[Name]** — Role (events, training, outreach)
-- **[Name]** — Role (plugins, documentation)
-- **[Name]** — Role (community)
+- **[Nome]** — Função (eventos, capacitação, divulgação)
+- **[Nome]** — Função (complementos, documentação)
+- **[Nome]** — Função (comunidade)
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}
@@ -61,11 +61,11 @@ Discover companies, contributors, and products supporting QGIS.
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1" >}}
 
-### How to Join
+### Como Participar
 
-- Email: [community@example.com]
-- Join our chat: [link]
-- Follow updates: [social links]
+- E-mail: [comunidade@exemplo.com]
+- Entre no nosso chat: [link]
+- Acompanhe as novidades: [links sociais]
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}

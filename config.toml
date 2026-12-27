@@ -1,8 +1,9 @@
 # May be overwritten in .github/workflows/github-pages.yml or other config files
 # Update baseURL for your specific User Group deployment
-baseURL = 'https://usergroup.qgis.org/'
-languageCode = 'en-us'
-title = 'QGIS User Group Template'
+baseURL = 'https://br.qgis.org/'
+languageCode = 'pt-BR'
+defaultContentLanguage = 'pt-br'
+title = 'QGIS Brasil'
 theme = 'qgis-website-theme'
 # Default pagination.
 # Can override this when needed e.g. {{ range (.Paginator 5).Pages }}
@@ -98,6 +99,7 @@ corner-radius = "0px"
 ## Url to navigation web component
 uniNavHeaderUrl = 'https://qgis.github.io/qgis-uni-navigation/index.js'
 uniNavHeaderLocationPrefix = "https://qgis.org"
+uniNavHeaderLogoIcon = "img/qgis_br.png"
 
 ## Url to news feed. After URL change you have to check 
 ## themes/qgis-website-theme/layouts/partials/contextmenu.html 
@@ -143,32 +145,32 @@ sectionPagesMenu = 'main'
 # See https://gohugo.io/content-management/menus/
 [menu]
 [[menu.main]]
-  name = "Home"
+  name = "Início"
   url = "/"
   weight = 10
 
 [[menu.main]]
-  name = "About Us"
+  name = "Sobre Nós"
   url = "/about-us/"
   weight = 20
 
 [[menu.main]]
-  name = "Case Studies"
+  name = "Casos de Estudo"
   url = "/case-studies/"
   weight = 30
 
 [[menu.main]]
-  name = "Events"
+  name = "Eventos"
   url = "/events/"
   weight = 40
 
 [[menu.main]]
-  name = "Community"
+  name = "Comunidade"
   url = "/community/"
   weight = 50
 
 [[menu.main]]
-  name = "Tutorials"
+  name = "Tutoriais"
   url = "/tutorials/"
   weight = 60
 
@@ -178,175 +180,175 @@ sectionPagesMenu = 'main'
   weight = 70
 
 [[menu.main]]
-  name = "Rules"
+  name = "Regras"
   url = "/rules/"
   weight = 80
 
 [[menu.qgis_org]]
-  name = "Project"
+  name = "Projeto"
   url = "https://qgis.org/project/overview"
   weight = 10
   #pre = "<i class='fa-solid fa-clipboard-question mr-1'></i>"
 
 [[menu.qgis_org]]
-  parent = "Project"
-  name = "Overview"
+  parent = "Projeto"
+  name = "Visão geral"
   url = "https://qgis.org/project/overview/"
   weight = 10
 
 [[menu.qgis_org]]
-  parent = "Project"
-  name = "Case studies"
+  parent = "Projeto"
+  name = "Casos de estudo"
   url = "https://qgis.org/project/case-studies/"
   weight = 20
 
 [[menu.qgis_org]]
-  parent = "Project"
-  name = "Plugins"
+  parent = "Projeto"
+  name = "Complementos"
   url = "https://plugins.qgis.org"
   weight = 30
 
 [[menu.qgis_org]]
-  parent = "Project"
-  name = "Visual Changelogs"
+  parent = "Projeto"
+  name = "Novidades visuais"
   url = "https://qgis.org/project/visual-changelogs"
   weight = 40
 
 
 [[menu.qgis_org]]
-  name = "Community"
+  name = "Comunidade"
   url = "https://qgis.org/community/involve"
   weight = 20
 
 [[menu.qgis_org]]
-  parent = "Community"
-  name = "Get involved"
+  parent = "Comunidade"
+  name = "Participe"
   url = "https://qgis.org/community/involve"
   weight = 10
 
 [[menu.qgis_org]]
-  parent = "Community"
-  name = "Certification Programme"
+  parent = "Comunidade"
+  name = "Programa de certificação"
   url = "https://qgis.org/community/certification"
   weight = 20
 
 [[menu.qgis_org]]
-  parent = "Community"
-  name = "QGIS Foundation"
+  parent = "Comunidade"
+  name = "Fundação QGIS"
   url = "https://qgis.org/community/foundation"
   weight = 30
 
 [[menu.qgis_org]]
-  parent = "Community"
-  name = "Project Organisation"
+  parent = "Comunidade"
+  name = "Organização do projeto"
   url = "https://qgis.org/community/organisation"
   weight = 80
 
 
 [[menu.qgis_org]]
-  parent = "Community"
-  name = "Local User Groups"
+  parent = "Comunidade"
+  name = "Grupos de usuários locais"
   url = "https://qgis.org/community/groups"
   weight = 110
 
   
 [[menu.qgis_org]]
-  parent = "Community"
-  name = "Members Blogs"
+  parent = "Comunidade"
+  name = "Blogs dos membros"
   url = "https://plugins.qgis.org/planet/"
   weight = 280
 
 [[menu.qgis_org]]
-  name = "Resources"
+  name = "Recursos"
   url = "https://qgis.org/resources/hub"
   weight = 40 # Sets the menu order 
   #pre = "<i class='fa-solid fa-handshake-angle mr-1'></i>"
 
 [[menu.qgis_org]]
-  parent = "Resources"
-  name = "Documentation"
+  parent = "Recursos"
+  name = "Documentação"
   url = "https://qgis.org/resources/hub"
   weight = 5 # Sets the menu order 
   #pre = "<i class='fa-solid fa-handshake-angle mr-1'></i>"  
 
 # Submenus are done this way: parent -> identifier
 [[menu.qgis_org]]
-  parent = "Resources"
-  name = "Installation guide"
+  parent = "Recursos"
+  name = "Guia de instalação"
   url = "https://qgis.org/resources/installation-guide/"
   weight = 10
 
 [[menu.qgis_org]]
-  parent = "Resources"
-  name = "Testing"
+  parent = "Recursos"
+  name = "Testes"
   url = "https://qgis.org/resources/testing/"
   weight = 30
 
 [[menu.qgis_org]]
-  parent = "Resources"
-  name = "Roadmap"
+  parent = "Recursos"
+  name = "Planejamento (Roadmap)"
   url = "https://qgis.org/resources/roadmap/"
   weight = 40
 
 [[menu.qgis_org]]
-  parent = "Resources"
-  name = "Reports"
+  parent = "Recursos"
+  name = "Relatórios"
   url = "https://qgis.org/resources/reports/"
   weight = 50
 
 
 [[menu.qgis_org]]
-  parent = "Resources"
-  name = "Books"
+  parent = "Recursos"
+  name = "Livros"
   url = "https://qgis.org/resources/books/"
   weight = 90
 
 [[menu.qgis_org]]
-  parent = "Resources"
-  name = "Contact and Support"
+  parent = "Recursos"
+  name = "Contato e suporte"
   url = "https://qgis.org/resources/support/"
   weight = 100
 
 [[menu.qgis_org]]
-  parent = "Resources"
-  name = "QGIS Metrics"
+  parent = "Recursos"
+  name = "Métricas do QGIS"
   url = "https://analytics.qgis.org"
   weight = 180
 
 [[menu.qgis_org]]
-  parent = "Resources"
-  name = "Plugins Metrics"
+  parent = "Recursos"
+  name = "Métricas de complementos"
   url = "https://plugins.qgis.org/metabase/public/dashboard/7ecd345f-7321-423d-9844-71e526a454a9"
   weight = 190
 
 [[menu.qgis_org]]
-  parent = "Resources"
+  parent = "Recursos"
   name = "Blog"
   url = "https://blog.qgis.org/"
   weight = 200
 
 [[menu.qgis_org]]
-  name = "Funding"
+  name = "Financiamento"
   url = "https://qgis.org/funding/donate"
   #pre = "<i class='fa-solid fa-circle-down mr-1'></i>"
   weight = 50 # Sets the menu order 
 
 [[menu.qgis_org]]
-  parent = "Funding"
-  name = "Donate"
+  parent = "Financiamento"
+  name = "Doar"
   url = "https://qgis.org/funding/donate"
   #pre = "<i class='fa-solid fa-circle-down mr-1'></i>"
   weight = 30 # Sets the menu order 
 
 [[menu.qgis_org]]
-  parent = "Funding"
-  name = "Membership"
+  parent = "Financiamento"
+  name = "Filiação"
   url = "https://qgis.org/funding/membership"
   weight = 230
 
 [[menu.qgis_org]]
-  parent = "Membership"
-  name = "Members"
+  parent = "Filiação"
+  name = "Membros"
   url = "https://qgis.org/funding/membership/members"
   weight = 240
 

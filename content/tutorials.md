@@ -1,25 +1,25 @@
 ---
 type: "page"
-title: "Tutorials"
-subtitle: "Learn QGIS with practical guides"
+title: "Tutoriais"
+subtitle: "Aprenda QGIS com guias práticos"
 draft: false
 sidebar: true
 ---
 
 {{< content-start >}}
 
-# Tutorials
+# Tutoriais
 
-Practical QGIS tutorials, including local data, projections, and workflows.
+Tutoriais práticos de QGIS, incluindo dados locais, projeções e fluxos de trabalho.
 
 {{< columns-start >}}
 {{< column-start class="is-flex-direction-column is-full">}}
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1" >}}
 
-- [Tutorial title] — [1–2 line summary of the tutorial and link]
-- [Tutorial title] — [1–2 line summary of the tutorial and link]
-- [Tutorial title] — [1–2 line summary of the tutorial and link]
+- [Título do tutorial] — [Resumo de 1–2 linhas do tutorial e link]
+- [Título do tutorial] — [Resumo de 1–2 linhas do tutorial e link]
+- [Título do tutorial] — [Resumo de 1–2 linhas do tutorial e link]
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}
@@ -28,9 +28,9 @@ Practical QGIS tutorials, including local data, projections, and workflows.
 
 {{< rich-box-start icon="📥" layoutClass="tips">}}
 {{< rich-content-start themeClass="coloring-1" >}}
-##### Contribute a Tutorial
+##### Contribua com um Tutorial
 
-Send tutorials or links to [tutorials@example.com].
+Envie tutoriais ou links para [tutoriais@exemplo.com].
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}

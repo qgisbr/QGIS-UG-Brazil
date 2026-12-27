@@ -1,25 +1,25 @@
 ---
 type: "page"
-title: "Case Studies"
-subtitle: "Local success stories"
+title: "Casos de Estudo"
+subtitle: "Histórias locais de sucesso"
 draft: false
 sidebar: true
 ---
 
 {{< content-start >}}
 
-# Case Studies
+# Casos de Estudo
 
-Showcasing projects, implementations, and impact stories from the QGIS community.
+Apresentando projetos, implementações e histórias de impacto da comunidade QGIS.
 
 {{< columns-start >}}
 {{< column-start class="is-flex-direction-column is-full">}}
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1" >}}
 
-- **[Project title]** — [1–2 line summary of the outcome and location]
-- **[Project title]** — [1–2 line summary of the outcome and location]
-- **[Project title]** — [1–2 line summary of the outcome and location]
+- **[Título do projeto]** — [Resumo de 1–2 linhas sobre o resultado e a localização]
+- **[Título do projeto]** — [Resumo de 1–2 linhas sobre o resultado e a localização]
+- **[Título do projeto]** — [Resumo de 1–2 linhas sobre o resultado e a localização]
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}
@@ -28,9 +28,9 @@ Showcasing projects, implementations, and impact stories from the QGIS community
 
 {{< rich-box-start icon="🗂️" layoutClass="tips">}}
 {{< rich-content-start themeClass="coloring-1" >}}
-##### Submit a Case Study
+##### Envie um Caso de Estudo
 
-Have a project to feature? Share details at [case-studies@example.com].
+Tem um projeto para divulgar? Compartilhe os detalhes em [casos-de-estudo@exemplo.com].
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}

@@ -1,7 +1,7 @@
 ---
 type: "page"
-title: "About Us"
-subtitle: "Meet our community"
+title: "Sobre Nós"
+subtitle: "Conheça nossa comunidade"
 draft: false
 sidebar: true
 url: "/about-us/"
@@ -9,54 +9,54 @@ url: "/about-us/"
 
 {{< content-start >}}
 
-# About Us
+# Sobre Nós
 
-We are a QGIS User Group, committed to promoting open-source geospatial technology and supporting practitioners.
+Somos um Grupo de Usuários QGIS, comprometido em promover a tecnologia geoespacial de código aberto e apoiar seus praticantes.
 
-## Our Mission
+## Nossa Missão
 
-Our mission is to:
-- Foster collaboration among QGIS users
-- Promote knowledge sharing and best practices
-- Support the growth of open-source GIS
-- Contribute to the global QGIS community
-- Provide learning opportunities for all skill levels
+Nossa missão é:
+- Incentivar a colaboração entre usuários de QGIS
+- Promover o compartilhamento de conhecimento e boas práticas
+- Apoiar o crescimento do SIG de código aberto
+- Contribuir com a comunidade global do QGIS
+- Oferecer oportunidades de aprendizado para todos os níveis de experiência
 
-## Our Team
+## Nossa Equipe
 
-### Coordinators / Leadership
+### Coordenação / Liderança
 
-- **Coordinator:** [Name]
-- **Regional/Local Leads:** [Names by region]
-- **Volunteers:** [Roles: outreach, events, training, comms]
+- **Coordenação:** [Nome]
+- **Lideranças Regionais/Locais:** [Nomes por região]
+- **Voluntários:** [Funções: divulgação, eventos, capacitação, comunicação]
 
-### Active Members
+### Membros Ativos
 
-We have members from diverse backgrounds including:
-- GIS professionals
-- Environmental scientists
-- Urban planners
-- Researchers
-- Students
-- Hobbyists
+Temos membros de diversas áreas, incluindo:
+- Profissionais de SIG
+- Cientistas ambientais
+- Planejadores urbanos
+- Pesquisadores
+- Estudantes
+- Entusiastas
 
-## Our Community
+## Nossa Comunidade
 
-We welcome everyone interested in QGIS, from complete beginners to experienced professionals. Our community values:
-- **Openness:** We embrace open-source principles and open collaboration
-- **Inclusivity:** Everyone is welcome regardless of background or skill level
-- **Learning:** We support continuous learning and knowledge sharing
-- **Contribution:** We encourage active participation and giving back to the community
+Damos as boas-vindas a todos os interessados em QGIS, desde iniciantes até profissionais experientes. Nossa comunidade valoriza:
+- **Abertura:** Adotamos os princípios de código aberto e colaboração aberta
+- **Inclusividade:** Todos são bem-vindos, independentemente de formação ou nível de experiência
+- **Aprendizado:** Apoiamos o aprendizado contínuo e o compartilhamento de conhecimento
+- **Contribuição:** Incentivamos a participação ativa e a retribuição à comunidade
 
-## Contact Us
+## Contato
 
-- **Email:** [your-email@example.com]
-- **Mailing List:** [link to mailing list]
-- **Social Media:** [links to social media]
-- **Chat:** [link to chat platform if available]
+- **E-mail:** [seu-email@exemplo.com]
+- **Lista de Discussão:** [link para a lista de discussão]
+- **Redes Sociais:** [links para redes sociais]
+- **Chat:** [link para plataforma de chat, se disponível]
 
-## Affiliations
+## Afiliações
 
-We are an official QGIS User Group recognized by the [QGIS Project](https://qgis.org). Learn more about QGIS User Groups [here](https://qgis.org/community/groups/).
+Somos um Grupo de Usuários oficial do QGIS reconhecido pelo [Projeto QGIS](https://qgis.org). Saiba mais sobre os Grupos de Usuários QGIS [aqui](https://qgis.org/community/groups/).
 
 {{< content-end >}}

@@ -1,27 +1,27 @@
 ---
 type: "page"
-title: "Events"
-subtitle: "Upcoming and past events"
+title: "Eventos"
+subtitle: "Próximos eventos e eventos anteriores"
 draft: false
 sidebar: true
 ---
 
 {{< content-start >}}
 
-# Events
+# Eventos
 
-Stay updated with our upcoming meetups, workshops, and conferences. Join us to learn, share, and network with fellow QGIS enthusiasts.
+Fique por dentro dos nossos próximos encontros, oficinas e conferências. Junte-se a nós para aprender, compartilhar e trocar experiências com outros entusiastas do QGIS.
 
-## Upcoming Events
+## Próximos Eventos
 
 {{< rich-box-start layoutClass="has-right rounded" >}}
 {{< rich-content-start themeClass="coloring-2" >}}
-### QGIS User Group Meetup (Placeholder)
+### Encontro do Grupo de Usuários QGIS (Exemplo)
 
-When: [Date]  
-Where: [City / Online]
+Quando: [Data]  
+Onde: [Cidade / Online]
 
-{{< button class = "is-primary1" link = "https://usergroup.qgis.org/" text = "Learn more" >}} 
+{{< button class = "is-primary1" link = "https://usergroup.qgis.org/" text = "Saiba mais" >}} 
 
 {{< rich-content-end >}}
 {{< rich-right-start >}}
@@ -36,17 +36,17 @@ Where: [City / Online]
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1">}}
 
-### Regular Meetups
+### Encontros Regulares
 
-We organize regular meetups where members can:
-- Share their latest QGIS projects
-- Learn new techniques and workflows
-- Get help with QGIS challenges
-- Network with other users
+Organizamos encontros regulares onde os membros podem:
+- Compartilhar seus projetos mais recentes no QGIS
+- Aprender novas técnicas e fluxos de trabalho
+- Obter ajuda com desafios no QGIS
+- Fazer networking com outros usuários
 
-**When:** [Add your meeting schedule]  
-**Where:** [Add your meeting location/online platform]  
-**Registration:** [Add registration information]
+**Quando:** [Adicione a programação dos encontros]  
+**Onde:** [Adicione o local / plataforma online]  
+**Inscrição:** [Adicione informações de inscrição]
 
 
 {{< rich-content-end >}}
@@ -57,16 +57,16 @@ We organize regular meetups where members can:
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1" >}}
 
-### Workshops & Training
+### Oficinas e Capacitações
 
-We regularly host hands-on workshops covering:
-- QGIS basics for beginners
-- Advanced analysis techniques
-- Plugin development
-- Cartography and visualization
-- Data processing workflows
+Realizamos regularmente oficinas práticas abordando:
+- Fundamentos do QGIS para iniciantes
+- Técnicas avançadas de análise
+- Desenvolvimento de complementos
+- Cartografia e visualização
+- Fluxos de processamento de dados
 
-Check back regularly for upcoming workshop announcements.
+Volte regularmente para conferir os anúncios das próximas oficinas.
 
 
 {{< rich-content-end >}}
@@ -74,16 +74,16 @@ Check back regularly for upcoming workshop announcements.
 {{< column-end >}}
 {{< columns-end >}}
 
-## Past Events
+## Eventos Anteriores
 
-[Add information about past events, presentations, or links to recordings]
+[Adicione informações sobre eventos anteriores, apresentações ou links para gravações]
 
 
 {{< rich-box-start icon="💁" layoutClass="tips">}}
 {{< rich-content-start themeClass="coloring-1" >}}
-##### Get Involved
+##### Envolva-se
 
-Want to present at our next meetup or organize an event? Contact us at [your-contact-email]
+Quer apresentar no nosso próximo encontro ou organizar um evento? Entre em contato pelo e-mail [seu-email-de-contato]
 
 
 {{< rich-content-end >}}

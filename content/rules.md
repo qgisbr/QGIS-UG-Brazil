@@ -1,103 +1,103 @@
 ---
 type: "page"
-title: "Rules"
-subtitle: "Community guidelines and code of conduct"
+title: "Regras"
+subtitle: "Diretrizes da comunidade e código de conduta"
 draft: false
 sidebar: true
 ---
 
 {{< content-start >}}
 
-# Rules and Guidelines
+# Regras e Diretrizes
 
-To ensure a welcoming and productive environment for all members, we ask everyone to follow these guidelines.
+Para garantir um ambiente acolhedor e produtivo para todos os membros, pedimos que todos sigam estas diretrizes.
 
-## Code of Conduct
+## Código de Conduta
 
-### Be Respectful
+### Seja Respeitoso
 
-- Treat all members with respect and courtesy
-- Welcome newcomers and help them feel included
-- Value diverse perspectives and experiences
-- Listen actively and thoughtfully
+- Trate todos os membros com respeito e cortesia
+- Dê as boas-vindas aos recém-chegados e ajude-os a se sentirem incluídos
+- Valorize diferentes perspectivas e experiências
+- Ouça de forma ativa e atenciosa
 
-### Be Collaborative
+### Seja Colaborativo
 
-- Share knowledge and resources freely
-- Provide constructive feedback
-- Help others learn and grow
-- Acknowledge the contributions of others
+- Compartilhe conhecimento e recursos livremente
+- Forneça feedback construtivo
+- Ajude os outros a aprender e crescer
+- Reconheça as contribuições dos demais
 
-### Be Professional
+### Seja Profissional
 
-- Keep discussions focused and on-topic
-- Avoid harassment, discrimination, or offensive behavior
-- Respect privacy and confidentiality
-- Use appropriate language
+- Mantenha as discussões focadas e dentro do tema
+- Evite assédio, discriminação ou comportamentos ofensivos
+- Respeite a privacidade e a confidencialidade
+- Utilize linguagem apropriada
 
-## Participation Guidelines
+## Diretrizes de Participação
 
-### Meetings and Events
+### Reuniões e Eventos
 
-- Register for events when required
-- Arrive on time
-- Participate actively and constructively
-- Silence mobile devices during presentations
+- Inscreva-se nos eventos quando necessário
+- Chegue no horário
+- Participe de forma ativa e construtiva
+- Silencie dispositivos móveis durante as apresentações
 
-### Online Communication
+### Comunicação Online
 
-- Be clear and concise in communications
-- Stay on topic in discussion channels
-- Use appropriate channels for different topics
-- Respect others' time and attention
+- Seja claro e conciso nas comunicações
+- Mantenha-se no assunto nos canais de discussão
+- Use os canais apropriados para cada tema
+- Respeite o tempo e a atenção dos outros
 
-### Content Sharing
+### Compartilhamento de Conteúdo
 
-- Share only content you have rights to share
-- Give proper attribution to sources
-- Respect intellectual property rights
-- Follow open-source licensing principles
+- Compartilhe apenas conteúdo que você tenha direito de divulgar
+- Dê os devidos créditos às fontes
+- Respeite os direitos de propriedade intelectual
+- Siga os princípios de licenciamento de código aberto
 
-## Enforcement
+## Aplicação
 
-### Reporting Issues
+### Relato de Problemas
 
-If you experience or witness behavior that violates these guidelines:
-1. Contact any board member or organizer
-2. Send an email to [conduct@example.com]
-3. All reports will be handled confidentially
+Se você vivenciar ou presenciar algum comportamento que viole estas diretrizes:
+1. Entre em contato com qualquer membro da coordenação ou organizador
+2. Envie um e-mail para [conduta@exemplo.com]
+3. Todos os relatos serão tratados de forma confidencial
 
-### Consequences
+### Consequências
 
-Violations may result in:
-- Warning and request to change behavior
-- Temporary suspension from events
-- Permanent removal from the group
+As violações podem resultar em:
+- Advertência e solicitação de mudança de comportamento
+- Suspensão temporária dos eventos
+- Remoção permanente do grupo
 
-## Membership
+## Filiação
 
-### Joining
+### Como Participar
 
-- Membership is open to anyone interested in QGIS
-- No fees required (or specify if applicable)
-- Register via [registration link/process]
+- A participação é aberta a qualquer pessoa interessada em QGIS
+- Não há cobrança de taxas (ou especifique se aplicável)
+- Inscreva-se via [link/processo de inscrição]
 
-### Responsibilities
+### Responsabilidades
 
-As a member, you are expected to:
-- Follow these rules and guidelines
-- Participate constructively
-- Support the group's mission
-- Contribute when able
+Como membro, espera-se que você:
+- Siga estas regras e diretrizes
+- Participe de forma construtiva
+- Apoie a missão do grupo
+- Contribua quando possível
 
-## Amendments
+## Alterações
 
-These rules may be updated from time to time. Members will be notified of significant changes.
+Estas regras podem ser atualizadas periodicamente. Os membros serão notificados sobre mudanças significativas.
 
-**Last updated:** [Date]
+**Última atualização:** [Data]
 
-## Questions?
+## Dúvidas?
 
-If you have questions about these rules, contact us at [contact@example.com]
+Se tiver dúvidas sobre estas regras, entre em contato pelo e-mail [contato@exemplo.com]
 
 {{< content-end >}}

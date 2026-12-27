@@ -14,11 +14,11 @@
                                 href="https://qgis.org/project/overview"
                                 class="footertitle text-nowrap"
                             >
-                                Project
+                                Projeto
                             </a>
                         </li>
                         {{- range site.Menus.qgis_org }}
-                            {{- if eq .Name "Project" }}
+                            {{- if eq .Name "Projeto" }}
                                 {{ range sort .Children "Weight" }}
                                     <li class="mb-4">
                                         <a
@@ -39,11 +39,11 @@
                                 href="https://qgis.org/community/involve"
                                 class="footertitle text-nowrap"
                             >
-                                Community
+                                Comunidade
                             </a>
                         </li>
                         {{- range site.Menus.qgis_org }}
-                            {{- if eq .Name "Community" }}
+                            {{- if eq .Name "Comunidade" }}
                                 {{ range sort .Children "Weight" }}
                                     <li class="mb-4">
                                         <a
@@ -64,11 +64,11 @@
                                 href="https://qgis.org/resources/hub"
                                 class="footertitle text-nowrap"
                             >
-                                Resources
+                                Recursos
                             </a>
                         </li>
                         {{- range site.Menus.qgis_org }}
-                            {{- if eq .Name "Resources" }}
+                            {{- if eq .Name "Recursos" }}
                                 {{ range sort .Children "Weight" }}
                                     <li class="mb-4">
                                         <a
@@ -89,11 +89,11 @@
                                 href="https://qgis.org/funding/donate"
                                 class="footertitle text-nowrap"
                             >
-                                Funding
+                                Financiamento
                             </a>
                         </li>
                         {{- range site.Menus.qgis_org }}
-                            {{- if eq .Name "Funding" }}
+                            {{- if eq .Name "Financiamento" }}
                                 {{ range sort .Children "Weight" }}
                                     <li class="mb-4">
                                         <a
@@ -112,7 +112,7 @@
             <div class="column is-2-desktop">
                 <a href="https://qgis.org/download">
                     <button class="button is-primary1 is-size-5">
-                        Download
+                        Baixar
                     </button>
                 </a>
             </div>
@@ -150,27 +150,27 @@
             <a
                 href="https://qgis.org/diversity"
                 class="column is-narrow is-offset-2-desktop"
-                >Diversity statement</a
+                >Declaração de diversidade</a
             >
             <a href="https://qgis.org/conduct" class="column is-narrow"
-                >Code of conduct</a
+                >Código de conduta</a
             >
             <a
                 href="https://qgis.org/environmental-policy"
                 class="column is-narrow"
-                >Environmental policy</a
+                >Política ambiental</a
             >
             <a href="https://qgis.org/license" class="column is-narrow"
-                >License</a
+                >Licença</a
             >
             <a href="https://qgis.org/styleguide" class="column is-narrow"
-                >Visual Style Guide</a
+                >Guia de estilo visual</a
             >
             <a href="https://qgis.org/goodies" class="column is-narrow"
-                >Goodies</a
+                >Extras</a
             >
             <a href="https://qgis.org/archive" class="column is-narrow"
-                >Archive</a
+                >Arquivo</a
             >
         </div>
         <div
@@ -180,14 +180,14 @@
                 href="https://github.com/qgis/QGIS-User-Group-Website/issues"
                 class="column is-narrow p-0 is-size-6"
                 target="_blank"
-                >Problems with this website? Report an issue here 🐙</a
+                >Problemas com este site? Relate um erro aqui 🐙</a
             >
         </div>
     </div>
     <div class="commit-link is-size-7">
         {{ $commit := readFile (print .Site.Params.commitFile) }}
         <p>
-            Commit revision:
+            Revisão do commit:
             <a
                 href="https://github.com/qgis/QGIS-User-Group-Website/commit/{{ $commit }}"
                 target="_blank"
