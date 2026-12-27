@@ -83,16 +83,16 @@ fancy-font = "'Sevillana', cursive"
 
 ## Gh repo edit link
 ## This repo is used for the "Edit this page" link
-githubRepo = "https://github.com/qgis/QGIS-User-Group-Website/"
+githubRepo = "https://github.com/qgisbr/QGIS-UG-Brazil/"
 githubSubdir = "content"
 githubBranch = "main"
 
 ## Gh repo for site footer (include trailing slash)
-githubUrl = "https://github.com/qgis/QGIS-User-Group-Website/"
+githubUrl = "https://github.com/qgisbr/QGIS-UG-Brazil/"
 ## GH Repo for filing a new issue
-githubIssueUrl = "https://github.com/qgis/QGIS-User-Group-Website/issues/new/choose"
+githubIssueUrl = "https://github.com/qgisbr/QGIS-UG-Brazil/issues/new/choose"
 ### Edit content repo (set to automatically enter "edit" mode; this is good for "improve this page" links)
-githubEditUrl = "https://github.com/qgis/QGIS-User-Group-Website/edit/main"
+githubEditUrl = "https://github.com/qgisbr/QGIS-UG-Brazil/edit/main"
 ### Radius for boxes
 corner-radius = "0px"
 
