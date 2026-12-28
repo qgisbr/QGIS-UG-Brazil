@@ -5,7 +5,7 @@ export class HomePage {
     public readonly pageBody: Locator;
     // Define locators here
 
-    public readonly textList: string[] = ["User Group"];
+    public readonly textList: string[] = ["QGIS Brasil", "Comunidade QGIS Brasil"];
 
     constructor(public readonly page: Page) {
         this.pageBody = this.page.locator("body");

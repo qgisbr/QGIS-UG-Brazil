@@ -59,30 +59,36 @@
 
       # Homepage
       check_status "/" "200" "Homepage returns HTTP 200"
-      check_content "/" "QGIS User Group Template" "Homepage has site title"
-      check_content "/" "Welcome to the QGIS User Group" "Homepage has welcome heading"
+      check_content "/" "QGIS Brasil" "Homepage has site title"
+      check_content "/" "Bem-vindo à Comunidade QGIS Brasil" "Homepage has welcome heading"
 
       # Key section pages
       check_status "/about-us/" "200" "About Us page returns HTTP 200"
-      check_content "/about-us/" "About Us" "About Us page has expected content"
+      check_content "/about-us/" "Sobre Nós" "About Us page has expected content"
 
       check_status "/case-studies/" "200" "Case Studies page returns HTTP 200"
-      check_content "/case-studies/" "Case Studies" "Case Studies page has expected content"
+      check_content "/case-studies/" "Casos de Estudo" "Case Studies page has expected content"
 
       check_status "/events/" "200" "Events page returns HTTP 200"
-      check_content "/events/" "Events" "Events page has expected content"
+      check_content "/events/" "Eventos" "Events page has expected content"
 
       check_status "/community/" "200" "Community page returns HTTP 200"
-      check_content "/community/" "Community" "Community page has expected content"
+      check_content "/community/" "Comunidade" "Community page has expected content"
+
+      check_status "/censo/" "200" "Censo page returns HTTP 200"
+      check_content "/censo/" "Censo de Usuários QGIS Brasil 2026" "Censo page has expected content"
 
       check_status "/tutorials/" "200" "Tutorials page returns HTTP 200"
-      check_content "/tutorials/" "Tutorials" "Tutorials page has expected content"
+      check_content "/tutorials/" "Tutoriais" "Tutorials page has expected content"
+
+      check_status "/learning-resources/" "200" "Learning Resources page returns HTTP 200"
+      check_content "/learning-resources/" "Recursos de Aprendizagem" "Learning Resources page has expected content"
 
       check_status "/blog/" "200" "Blog page returns HTTP 200"
       check_content "/blog/" "Blog" "Blog page has expected content"
 
       check_status "/rules/" "200" "Rules page returns HTTP 200"
-      check_content "/rules/" "Rules" "Rules page has expected content"
+      check_content "/rules/" "Regras" "Rules page has expected content"
 
       # Search index (JSON output enabled on home)
       check_status "/index.json" "200" "Search JSON index returns HTTP 200"

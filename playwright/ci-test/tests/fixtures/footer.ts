@@ -26,7 +26,6 @@ export class Footer {
     public readonly booksLink: Locator;
     public readonly supportLink: Locator;
     public readonly qgisDashboardLink: Locator;
-    public readonly resourcesHubLink: Locator;
     public readonly blogLink: Locator;
     public readonly donateLink: Locator;
     public readonly membershipList: Locator;
@@ -47,101 +46,105 @@ export class Footer {
         this.banner = this.page.getByRole("contentinfo");
         this.liElement = this.banner.locator("li");
         this.projectList = this.liElement
-            .filter({ hasText: "Project" })
+            .filter({ hasText: "Projeto" })
             .first();
-        this.communityList = this.liElement.filter({ hasText: "Community" });
-        this.resourcesList = this.liElement.filter({ hasText: "Resources" });
-        this.fundingList = this.liElement.filter({ hasText: "Funding" });
-        this.downloadLink = this.banner
-            .locator("div")
-            .filter({ hasText: "Download" })
-            .nth(2);
-        this.featuresLink = this.banner.getByRole("link", { name: "Overview" });
+        this.communityList = this.liElement
+            .filter({ hasText: "Comunidade" })
+            .first();
+        this.resourcesList = this.liElement.filter({ hasText: "Recursos" });
+        this.fundingList = this.liElement
+            .filter({ hasText: "Financiamento" })
+            .first();
+        this.downloadLink = this.banner.getByRole("button", {
+            name: "Baixar",
+        });
+        this.featuresLink = this.banner.getByRole("link", {
+            name: "Visão geral",
+        });
         this.caseStudiesLink = this.banner.getByRole("link", {
-            name: "Case studies",
+            name: "Casos de estudo",
         });
         this.pluginsLink = this.banner.getByRole("link", {
-            name: "Plugins",
+            name: "Complementos",
             exact: true,
         });
         this.visualChangelogsLink = this.banner.getByRole("link", {
-            name: "Visual Changelogs",
+            name: "Novidades visuais",
         });
         this.getInvolvedLink = this.banner.getByRole("link", {
-            name: "Get involved",
+            name: "Participe",
         });
-        this.becomeCertifiedMemberLink = this.page
-            .getByRole("link", {
-                name: "Certification Programme",
-                exact: true,
-            })
-            .first();
-        this.qgisFoundationLink = this.banner.getByRole("link", {
-            name: "QGIS Foundation",
-        });
-        this.projectOrganisationLink = this.banner.getByRole("link", {
-            name: "Project Organisation",
-        });
-        this.localUserGroupsLink = this.banner.getByRole("link", {
-            name: "Local User Groups",
-        });
-        this.membersBlogsList = this.liElement.filter({
-            hasText: "Members Blogs",
-        });
-        this.documentationLink = this.page
-            .getByRole("link", {
-                name: "Documentation",
-                exact: true,
-            })
-            .first();
-        this.installationGuideLink = this.liElement.filter({
-            hasText: "Installation guide",
-        });
-        this.roadmapLink = this.banner.getByRole("link", { name: "Roadmap" });
-        this.reportsLink = this.banner.getByRole("link", { name: "Reports" });
-        this.booksLink = this.banner.getByRole("link", { name: "Books" });
-        this.supportLink = this.banner.getByRole("link", { name: "Support" });
-        this.qgisDashboardLink = this.banner.getByRole("link", {
-            name: "QGIS Metrics",
+        this.becomeCertifiedMemberLink = this.banner.getByRole("link", {
+            name: "Programa de certificação",
             exact: true,
         });
-        this.resourcesHubLink = this.banner.getByRole("link", {
-            name: "Resources Hub",
+        this.qgisFoundationLink = this.banner.getByRole("link", {
+            name: "Fundação QGIS",
+        });
+        this.projectOrganisationLink = this.banner.getByRole("link", {
+            name: "Organização do projeto",
+        });
+        this.localUserGroupsLink = this.banner.getByRole("link", {
+            name: "Grupos de usuários locais",
+        });
+        this.membersBlogsList = this.liElement.filter({
+            hasText: "Blogs dos membros",
+        });
+        this.documentationLink = this.banner.getByRole("link", {
+            name: "Documentação",
+            exact: true,
+        });
+        this.installationGuideLink = this.liElement.filter({
+            hasText: "Guia de instalação",
+        });
+        this.roadmapLink = this.banner.getByRole("link", {
+            name: "Planejamento (Roadmap)",
+        });
+        this.reportsLink = this.banner.getByRole("link", {
+            name: "Relatórios",
+        });
+        this.booksLink = this.banner.getByRole("link", { name: "Livros" });
+        this.supportLink = this.banner.getByRole("link", {
+            name: "Contato e suporte",
+        });
+        this.qgisDashboardLink = this.banner.getByRole("link", {
+            name: "Métricas do QGIS",
             exact: true,
         });
         this.blogLink = this.banner.getByRole("link", {
             name: "Blog",
             exact: true,
         });
-        this.donateLink = this.banner.getByRole("link", { name: "Donate" });
-        this.membershipList = this.liElement.filter({ hasText: "Membership" });
-        this.diversityStatementLink = this.page.getByRole("link", {
-            name: "Diversity statement",
+        this.donateLink = this.banner.getByRole("link", { name: "Doar" });
+        this.membershipList = this.liElement.filter({ hasText: "Filiação" });
+        this.diversityStatementLink = this.banner.getByRole("link", {
+            name: "Declaração de diversidade",
         });
-        this.codeOfConductLink = this.page.getByRole("link", {
-            name: "Code of conduct",
+        this.codeOfConductLink = this.banner.getByRole("link", {
+            name: "Código de conduta",
         });
-        this.environmentalPolicyLink = this.page.getByRole("link", {
-            name: "Environmental policy",
+        this.environmentalPolicyLink = this.banner.getByRole("link", {
+            name: "Política ambiental",
         });
-        this.licenseLink = this.page.getByRole("link", { name: "License" });
-        this.visualStyleGuideLink = this.page.getByRole("link", {
-            name: "Visual Style Guide",
-        }).last();
-        this.goodiesLink = this.page.getByRole("link", {
-            name: "Goodies",
+        this.licenseLink = this.banner.getByRole("link", { name: "Licença" });
+        this.visualStyleGuideLink = this.banner.getByRole("link", {
+            name: "Guia de estilo visual",
+        });
+        this.goodiesLink = this.banner.getByRole("link", {
+            name: "Extras",
             exact: true,
         });
-        this.archiveLink = this.page
-            .getByRole("link", { name: "Archive" })
-            .last();
-        this.logoImage = this.page.getByRole("img", { name: "Logo" });
-        this.facebookLink = this.page.getByRole("link", { name: "" });
-        this.youtubeLink = this.page.getByRole("link", { name: "" });
-        this.mapstodonLink = this.page
+        this.archiveLink = this.banner.getByRole("link", {
+            name: "Arquivo",
+            exact: true,
+        });
+        this.logoImage = this.banner.getByRole("img", { name: "Logo" });
+        this.facebookLink = this.banner.getByRole("link", { name: "" });
+        this.youtubeLink = this.banner.getByRole("link", { name: "" });
+        this.mapstodonLink = this.banner
             .locator("div:nth-child(2) > div:nth-child(2) > a:nth-child(4)")
             .first();
-        this.ghLink = this.page.getByRole("link", { name: "" });
-        this.mailLink = this.page.getByRole("link", { name: "" });
+        this.ghLink = this.banner.getByRole("link", { name: "" });
+        this.mailLink = this.banner.getByRole("link", { name: "" });
     }
 }

@@ -25,58 +25,37 @@ const test = base.extend<HomePageFixtures>({
 });
 
 test.describe("Home page", () => {
-    test.beforeEach(async ({ header, homePage }) => {
-        // Go to the home url before each test.
+    test.beforeEach(async ({ homePage }) => {
         await homePage.goto();
     });
 
-    test("Header", async ({ header }) => {
+    test("Header", async ({ page, header }) => {
         await expect(header.logoLink).toBeVisible();
 
-        // About
-        await expect(header.aboutLink).toBeVisible();
-        await header.aboutLink.hover();
-        await expect(header.featuresLink).toBeVisible();
-        await expect(header.mapsLink).toBeVisible();
-        await expect(header.caseStudiesLink).toBeVisible();
-        await expect(header.newsAndBlog).toBeVisible();
-        await expect(header.visualChangelogLink).toBeVisible();
-        await expect(header.roadmapLink).toBeVisible();
-        await expect(header.membersLink).toBeVisible();
-        await expect(header.supportLink).toBeVisible();
+        const navItems = [
+            "Início",
+            "Sobre Nós",
+            "Casos de Estudo",
+            "Eventos",
+            "Comunidade",
+            "Censo",
+            "Tutoriais",
+            "Recursos",
+            "Blog",
+            "Regras",
+        ];
 
-        // Resources
+        for (const name of navItems) {
+            await expect(
+                page.getByRole("link", { name, exact: true }).first(),
+            ).toBeVisible();
+        }
 
-        await expect(header.resourcesLink).toBeVisible();
-        await header.resourcesLink.hover();
-        await expect(header.documentationLink).toBeVisible();
-        await expect(header.resourcesHubLink).toBeVisible();
-        await expect(header.pluginsLink).toBeVisible();
-        await expect(header.booksLink).toBeVisible();
-        await expect(header.certifiedMemberLink).toBeVisible();
-        await expect(header.reportsLink).toBeVisible();
-
-        // Community
-        await expect(header.communityLink).toBeVisible();
-        await header.communityLink.hover();
-        await expect(header.getInvolvedLink).toBeVisible();
-        await expect(header.meetingsLink).toBeVisible();
-        await expect(header.qgisFoundationLink).toBeVisible();
-        await expect(header.projectOrganisationLink).toBeVisible();
-        await expect(header.membersBlogLink).toBeVisible();
-        await expect(header.userGroupLink).toBeVisible();
-        await expect(header.metricsLink).toBeVisible();
-
-        // Buttons
-        await expect(header.downloadLink).toBeVisible();
-        await expect(header.donateLink).toBeVisible();
         await expect(header.searchInput).toBeVisible();
         await expect(header.searchInput).toBeEmpty();
     });
 
     test("Content", async ({ homePage }) => {
-        // Add more tests here
-
         for (const text of homePage.textList) {
             await expect(homePage.pageBody).toContainText(text);
         }
