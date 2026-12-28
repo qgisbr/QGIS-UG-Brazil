@@ -9,6 +9,6 @@
     location-prefix="{{ $locationPrefix }}"
     logo-icon="{{ $logoIcon | absURL }}"
     logo-link="{{ .Site.BaseURL }}"
-    second-menu-prefix="https://br.qgis.org/"
+    second-menu-prefix="{{ strings.TrimSuffix "/" .Site.BaseURL }}"
     secondary-menu-config="https://raw.githubusercontent.com/qgisbr/QGIS-UG-Brazil/main/static/config/navigation.json"
 ></qg-top-nav>
