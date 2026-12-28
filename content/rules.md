@@ -10,94 +10,72 @@ sidebar: true
 
 # Regras e Diretrizes
 
-Para garantir um ambiente acolhedor e produtivo para todos os membros, pedimos que todos sigam estas diretrizes.
+Para garantir um ambiente acolhedor, respeitoso e produtivo em todos os espaços do **QGIS Brasil**, pedimos que todos sigam estas diretrizes, alinhadas ao documento oficial da comunidade em [qgisbr/regras-canais](https://github.com/qgisbr/regras-canais).
 
 ## Código de Conduta
 
-### Seja Respeitoso
+### 1. Política Anti-assédio
 
-- Trate todos os membros com respeito e cortesia
-- Dê as boas-vindas aos recém-chegados e ajude-os a se sentirem incluídos
-- Valorize diferentes perspectivas e experiências
-- Ouça de forma ativa e atenciosa
+- Não serão tolerados comentários ofensivos sobre gênero, orientação sexual, deficiências, aparência física, raça ou credo.
+- Os canais da comunidade não são espaço para paquera ou assédio — respeite todos os participantes.
+- Termos inadequados, intimidação, perseguição, bullying ou comportamento rude, ofensivo ou desrespeitoso não serão tolerados.
+- Piadas sexistas, machistas, misóginas ou discriminatórias contra minorias, pessoas ou grupos não serão toleradas.
+- O uso de conteúdo adulto (vídeos, GIFs, imagens ou áudios) não é permitido.
+- Evite discussões político-partidárias e avatares polêmicos nos canais.
 
-### Seja Colaborativo
+### 2. Política Anti-spam
 
-- Compartilhe conhecimento e recursos livremente
-- Forneça feedback construtivo
-- Ajude os outros a aprender e crescer
-- Reconheça as contribuições dos demais
+- Não faça spam nem propaganda não solicitada nos canais da comunidade.
 
-### Seja Profissional
+### 3. Política Antipirataria
 
-- Mantenha as discussões focadas e dentro do tema
-- Evite assédio, discriminação ou comportamentos ofensivos
-- Respeite a privacidade e a confidencialidade
-- Utilize linguagem apropriada
+- Pirataria é crime: não repasse links para material protegido por direitos autorais nos grupos.
+- Quem repassar material protegido poderá ser denunciado ao autor ou detentor dos direitos.
 
-## Diretrizes de Participação
+## Diretrizes de Participação nos Canais
 
-### Reuniões e Eventos
+### Comunicação e Boas Práticas
 
-- Inscreva-se nos eventos quando necessário
-- Chegue no horário
-- Participe de forma ativa e construtiva
-- Silencie dispositivos móveis durante as apresentações
+- **Seja direto:** não precisa pedir permissão para perguntar nem perguntar se alguém conhece um assunto antes de enviar sua dúvida — formule sua pergunta diretamente com o máximo de detalhes possível.
+- **Use respostas em sequência (thread):** ao responder alguém, utilize a função *Responder* na mensagem correspondente para manter o contexto organizado.
+- **Tenha paciência:** os canais funcionam de forma assíncrona e voluntária; não há acordo de tempo de resposta.
+- **Mantenha o foco:** preserve o tema central de geotecnologias e QGIS, evitando assuntos *off-topic* (como política, futebol ou jogos).
+- **Avatares nos grupos:** evite avatares de campanhas político-partidárias, causas polêmicas ou propaganda de produtos e eventos.
 
-### Comunicação Online
+### Divulgação e Compartilhamento
 
-- Seja claro e conciso nas comunicações
-- Mantenha-se no assunto nos canais de discussão
-- Use os canais apropriados para cada tema
-- Respeite o tempo e a atenção dos outros
-
-### Compartilhamento de Conteúdo
-
-- Compartilhe apenas conteúdo que você tenha direito de divulgar
-- Dê os devidos créditos às fontes
-- Respeite os direitos de propriedade intelectual
-- Siga os princípios de licenciamento de código aberto
+- **O que incentivamos:** *Coding Dojos*, *Hackathons*, palestras, eventos comunitários gratuitos e iniciativas que promovam compartilhamento de conhecimento e colaboração.
+- **Vagas de emprego, canais, eventos, produtos e serviços:** consulte previamente os administradores em privado antes de divulgar. Mesmo quando autorizado, evite *flood*.
+- **Links:** evite enviar vários links em sequência e **nunca** utilize encurtadores com anúncios; poste sempre a URL direta.
+- **Trechos de código e erros:** para evitar *flood* nos chats, compartilhe trechos longos usando [GitHub Gist](https://gist.github.com/), [GitLab Snippets](https://gitlab.com/-/snippets) ou [Pastebin](https://pastebin.com/) e envie apenas o link.
 
 ## Aplicação
 
 ### Relato de Problemas
 
-Se você vivenciar ou presenciar algum comportamento que viole estas diretrizes:
-1. Entre em contato com qualquer membro da coordenação ou organizador
-2. Envie um e-mail para [conduta@exemplo.com]
-3. Todos os relatos serão tratados de forma confidencial
+Se você vivenciar ou presenciar comportamento que viole estas diretrizes:
+1. Entre em contato em privado com qualquer administrador/moderador do canal.
+2. Envie um e-mail para [comunidade@qgisbrasil.org](mailto:comunidade@qgisbrasil.org).
+3. Todos os relatos serão tratados de forma confidencial.
 
 ### Consequências
 
-As violações podem resultar em:
-- Advertência e solicitação de mudança de comportamento
-- Suspensão temporária dos eventos
-- Remoção permanente do grupo
+Aqueles que não respeitarem estas condutas serão advertidos em privado e, caso o comportamento persista, serão removidos do grupo, canal ou evento.
 
-## Filiação
+## Participação e Canais
 
-### Como Participar
-
-- A participação é aberta a qualquer pessoa interessada em QGIS
-- Não há cobrança de taxas (ou especifique se aplicável)
-- Inscreva-se via [link/processo de inscrição]
-
-### Responsabilidades
-
-Como membro, espera-se que você:
-- Siga estas regras e diretrizes
-- Participe de forma construtiva
-- Apoie a missão do grupo
-- Contribua quando possível
+- A participação no **QGIS Brasil** é aberta e gratuita a qualquer pessoa interessada em QGIS.
+- Participe pelos nossos canais oficiais:
+  - **Lista de e-mail:** [Google Groups QGIS Brasil](https://groups.google.com/group/qgisbrasil)
+  - **Telegram:** [t.me/thinkfreeqgis](https://t.me/thinkfreeqgis)
+  - **Instagram:** [@qgisbr](https://instagram.com/qgisbr)
 
 ## Alterações
 
-Estas regras podem ser atualizadas periodicamente. Os membros serão notificados sobre mudanças significativas.
-
-**Última atualização:** [Data]
+Estas diretrizes podem ser atualizadas periodicamente pela comunidade no repositório [qgisbr/regras-canais](https://github.com/qgisbr/regras-canais).
 
 ## Dúvidas?
 
-Se tiver dúvidas sobre estas regras, entre em contato pelo e-mail [contato@exemplo.com]
+Se tiver dúvidas sobre estas regras, entre em contato pelo e-mail [comunidade@qgisbrasil.org](mailto:comunidade@qgisbrasil.org).
 
 {{< content-end >}}

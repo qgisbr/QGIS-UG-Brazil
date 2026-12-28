@@ -170,9 +170,19 @@ sectionPagesMenu = 'main'
   weight = 50
 
 [[menu.main]]
+  name = "Censo"
+  url = "/censo/"
+  weight = 55
+
+[[menu.main]]
   name = "Tutoriais"
   url = "/tutorials/"
   weight = 60
+
+[[menu.main]]
+  name = "Recursos"
+  url = "/learning-resources/"
+  weight = 65
 
 [[menu.main]]
   name = "Blog"

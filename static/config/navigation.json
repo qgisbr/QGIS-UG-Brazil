@@ -43,8 +43,22 @@
           {
             "type": "second-menu",
             "settings": {
+              "name": "Censo",
+              "href": "/censo/"
+            }
+          },
+          {
+            "type": "second-menu",
+            "settings": {
               "name": "Tutoriais",
               "href": "/tutorials/"
+            }
+          },
+          {
+            "type": "second-menu",
+            "settings": {
+              "name": "Recursos",
+              "href": "/learning-resources/"
             }
           },
           {

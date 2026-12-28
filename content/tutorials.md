@@ -17,9 +17,9 @@ Tutoriais práticos de QGIS, incluindo dados locais, projeções e fluxos de tra
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1" >}}
 
-- [Título do tutorial] — [Resumo de 1–2 linhas do tutorial e link]
-- [Título do tutorial] — [Resumo de 1–2 linhas do tutorial e link]
-- [Título do tutorial] — [Resumo de 1–2 linhas do tutorial e link]
+Esta seção está em construção. Estamos organizando uma coleção de tutoriais em português para ajudar você a dominar o QGIS — desde os primeiros passos até fluxos de trabalho mais avançados.
+
+Tem um tutorial legal ou conhece um material útil? Envie para a gente e ajude a comunidade a crescer!
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}
@@ -30,7 +30,7 @@ Tutoriais práticos de QGIS, incluindo dados locais, projeções e fluxos de tra
 {{< rich-content-start themeClass="coloring-1" >}}
 ##### Contribua com um Tutorial
 
-Envie tutoriais ou links para [tutoriais@exemplo.com].
+Envie tutoriais ou links para [comunidade@qgisbrasil.org](mailto:comunidade@qgisbrasil.org).
 
 {{< rich-content-end >}}
 {{< rich-box-end >}}
