@@ -1,0 +1,16 @@
+{{- $href := .Destination -}}
+{{- if and (strings.HasPrefix $href "/") (not (strings.HasPrefix $href "//")) -}}
+  {{- $href = (strings.TrimPrefix "/" $href) | relURL -}}
+{{- end -}}
+<a
+    href="{{ $href | safeURL }}"
+    {{ with .Title }}
+        title="{{ . }}"
+        class="{{ . }}"
+    {{ end }}
+    {{ if and (strings.HasPrefix .Destination "http") (not (strings.HasPrefix .Destination site.BaseURL)) }}
+        target="_blank"
+        rel="noopener"
+        class="external-link"
+    {{ end }}
+>{{ .Text | safeHTML }}</a>
