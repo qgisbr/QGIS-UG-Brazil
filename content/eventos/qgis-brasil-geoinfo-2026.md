@@ -11,6 +11,8 @@ url: "/events/qgis-brasil-geoinfo-2026/"
 
 # QGIS Brasil no GEOINFO 2026 🌎💻
 
+![Encontro da comunidade QGIS Brasil no GEOINFO 2026](/img/events/geoinfo-2026.webp)
+
 Para fechar o ano, relembramos a participação da comunidade **QGIS Brasil** no **GEOINFO 2026**, que foi marcado por momentos de aprendizado, troca de experiências e integração da comunidade de geotecnologias.
 
 ## Atividades realizadas

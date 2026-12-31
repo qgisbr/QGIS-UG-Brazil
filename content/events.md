@@ -26,7 +26,7 @@ Nenhum evento previsto no momento.
 
 ## Eventos Anteriores
 
-{{< rich-box-start layoutClass="rounded" >}}
+{{< rich-box-start layoutClass="has-right rounded" >}}
 {{< rich-content-start themeClass="coloring-2" >}}
 ### QGIS Brasil no GEOINFO 2026
 
@@ -37,6 +37,9 @@ Participação da comunidade QGIS Brasil no GEOINFO 2026 com minicurso de Desenv
 
 {{< button class = "is-primary1" link = "/events/qgis-brasil-geoinfo-2026/" text = "Ver detalhes" >}}
 {{< rich-content-end >}}
+{{< rich-right-start >}}
+![Encontro da comunidade QGIS Brasil no GEOINFO 2026](/img/events/geoinfo-2026.webp)
+{{< rich-right-end >}}
 {{< rich-box-end >}}
 
 {{< rich-box-start layoutClass="has-right rounded" >}}
