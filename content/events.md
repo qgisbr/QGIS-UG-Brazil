@@ -26,6 +26,19 @@ Nenhum evento previsto no momento.
 
 ## Eventos Anteriores
 
+{{< rich-box-start layoutClass="rounded" >}}
+{{< rich-content-start themeClass="coloring-2" >}}
+### QGIS Brasil no GEOINFO 2026
+
+**Quando:** Dezembro de 2026  
+**Onde:** São José dos Campos (SP)
+
+Participação da comunidade QGIS Brasil no GEOINFO 2026 com minicurso de Desenvolvimento de Plugins para QGIS (Leandro França, GeoOne), mesa-redonda sobre Ciência Aberta (Luiz Motta, IBAMA), encontro presencial da comunidade, divulgação do Censo 2026 e camisas comemorativas.
+
+{{< button class = "is-primary1" link = "/events/qgis-brasil-geoinfo-2026/" text = "Ver detalhes" >}}
+{{< rich-content-end >}}
+{{< rich-box-end >}}
+
 {{< rich-box-start layoutClass="has-right rounded" >}}
 {{< rich-content-start themeClass="coloring-2" >}}
 ### Encontro de Usuários QGIS no MundoGEO Connect 2025

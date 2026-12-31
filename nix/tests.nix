@@ -67,7 +67,7 @@
       check_content "/about-us/" "Sobre Nós" "About Us page has expected content"
 
       check_status "/case-studies/" "200" "Case Studies page returns HTTP 200"
-      check_content "/case-studies/" "Casos de Estudo" "Case Studies page has expected content"
+      check_content "/case-studies/" "Estudos de Caso" "Case Studies page has expected content"
 
       check_status "/events/" "200" "Events page returns HTTP 200"
       check_content "/events/" "Eventos" "Events page has expected content"

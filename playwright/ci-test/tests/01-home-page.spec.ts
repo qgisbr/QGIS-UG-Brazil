@@ -35,7 +35,7 @@ test.describe("Home page", () => {
         const navItems = [
             "Início",
             "Sobre Nós",
-            "Casos de Estudo",
+            "Estudos de Caso",
             "Eventos",
             "Comunidade",
             "Censo",

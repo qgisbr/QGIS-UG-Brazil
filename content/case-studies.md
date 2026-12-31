@@ -1,6 +1,6 @@
 ---
 type: "page"
-title: "Casos de Estudo"
+title: "Estudos de Caso"
 subtitle: "Histórias locais de sucesso"
 draft: false
 sidebar: true
@@ -8,7 +8,7 @@ sidebar: true
 
 {{< content-start >}}
 
-# Casos de Estudo
+# Estudos de Caso
 
 Apresentando projetos, implementações e histórias de impacto da comunidade QGIS no Brasil.
 
@@ -33,7 +33,7 @@ A Secretaria de Finanças de Caucaia migrou arquivos CAD e PDFs estáticos para 
 
 {{< rich-box-start icon="🗂️" layoutClass="tips">}}
 {{< rich-content-start themeClass="coloring-1" >}}
-##### Envie um Caso de Estudo
+##### Envie um Estudo de Caso
 
 Você usa o QGIS em projetos no Brasil (gestão pública, meio ambiente, pesquisa acadêmica, infraestrutura, agricultura ou planejamento urbano)? Compartilhe o resumo do projeto, os resultados alcançados, uma imagem ilustrativa e a localização pelo e-mail [comunidade@qgisbrasil.org](mailto:comunidade@qgisbrasil.org) para aparecer nesta página.
 

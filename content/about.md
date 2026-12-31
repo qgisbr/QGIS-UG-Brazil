@@ -94,7 +94,7 @@ Nossos membros atuam em áreas diversas, incluindo profissionais de SIG, cientis
 
 Existem duas formas principais de começar a colaborar com o QGIS Brasil:
 
-- **Contribuir com conteúdo:** envie um Caso de Estudo, Tutorial ou artigo para o Blog com foco em aplicações no Brasil.
+- **Contribuir com conteúdo:** envie um Estudo de Caso, Tutorial ou artigo para o Blog com foco em aplicações no Brasil.
 - **Voluntariar-se em frentes de trabalho:** ajude na manutenção do site, tradução, organização de eventos, moderação e divulgação.
 
 Para enviar sua proposta ou se voluntariar, escreva para [comunidade@qgisbrasil.org](mailto:comunidade@qgisbrasil.org).

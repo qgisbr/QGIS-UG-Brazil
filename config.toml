@@ -155,7 +155,7 @@ sectionPagesMenu = 'main'
   weight = 20
 
 [[menu.main]]
-  name = "Casos de Estudo"
+  name = "Estudos de Caso"
   url = "/case-studies/"
   weight = 30
 
@@ -208,7 +208,7 @@ sectionPagesMenu = 'main'
 
 [[menu.qgis_org]]
   parent = "Projeto"
-  name = "Casos de estudo"
+  name = "Estudos de caso"
   url = "https://qgis.org/project/case-studies/"
   weight = 20
 

@@ -62,7 +62,7 @@ export class Footer {
             name: "Visão geral",
         });
         this.caseStudiesLink = this.banner.getByRole("link", {
-            name: "Casos de estudo",
+            name: "Estudos de caso",
         });
         this.pluginsLink = this.banner.getByRole("link", {
             name: "Complementos",

@@ -65,6 +65,7 @@ Quer atuar como voluntário em eventos, capacitações, tradução, documentaç�
 - **Lista de e-mail:** [Google Groups](https://groups.google.com/group/qgisbrasil)
 - **Telegram:** [t.me/thinkfreeqgis](https://t.me/thinkfreeqgis)
 - **Instagram:** [@qgisbr](https://instagram.com/qgisbr)
+- **Facebook:** [Grupo QGIS Brasil](https://www.facebook.com/groups/qgisbrasil/)
 - **Censo 2026:** [Responder à pesquisa](/censo/)
 
 {{< rich-content-end >}}
