@@ -35,9 +35,15 @@
                     </div>
                     <div class="is-vcentered">
                         {{ if .Params.ButtonText }}
+                            {{ $btnHref := .Params.ButtonLink }}
+                            {{ if and (strings.HasPrefix $btnHref "/") (not (strings.HasPrefix $btnHref "//")) }}
+                                {{ $btnHref = (strings.TrimPrefix "/" $btnHref) | relURL }}
+                            {{ else if not (strings.HasPrefix $btnHref "http") }}
+                                {{ $btnHref = absURL $btnHref }}
+                            {{ end }}
                             <a
                                 class="button is-primary1 is-size-5"
-                                href="{{ .Params.ButtonLink | absURL }}"
+                                href="{{ $btnHref | safeURL }}"
                             >
                                 {{ .Params.ButtonText }}
                             </a>

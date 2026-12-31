@@ -1,0 +1,24 @@
+{{ $class := .Get "class" | default "is-primary" }}
+{{ $icon := .Get "icon" | default "" }}
+{{ $text := .Get "text" | default "" }}
+{{ $link := .Get "link" | default "" }}
+{{ $fullwidth := .Get "fullwidth" | default "false" }}
+{{ $width := "" }}
+{{ if eq $fullwidth "true" }}
+{{ $width = "is-fullwidth" }}
+{{ end }}
+{{ $href := $link }}
+{{ if and (strings.HasPrefix $link "/") (not (strings.HasPrefix $link "//")) }}
+{{ $href = (strings.TrimPrefix "/" $link) | relURL }}
+{{ else if not (strings.HasPrefix $link "http") }}
+{{ $href = absURL $link }}
+{{ end }}
+
+<a class="button {{ $class }} {{ $width }}" href="{{ $href | safeURL }}">
+    {{- if ne $icon "" }}
+    <span class="icon is-small">
+    <i class="{{ $icon }}"></i>
+    </span>
+    {{- end }}
+    <span>{{ $text }}</span>
+</a>
